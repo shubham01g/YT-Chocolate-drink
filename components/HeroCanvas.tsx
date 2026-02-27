@@ -227,7 +227,8 @@ export default function HeroCanvas() {
 
         for (let i = 0; i < TOTAL_FRAMES; i++) {
             const img = new Image();
-            img.src = `/sequence/frame_${i}.jpg`;
+            const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+            img.src = `${basePath}/sequence/frame_${i}.jpg`;
             img.onload = () => {
                 loaded++;
                 setLoadProgress((loaded / TOTAL_FRAMES) * 100);

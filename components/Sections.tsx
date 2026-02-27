@@ -100,9 +100,9 @@ export function VideoSection() {
                                 objectFit: "cover",
                                 display: "block",
                             }}
-                            poster="/sequence/frame_95.jpg"
+                            poster={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/sequence/frame_95.jpg`}
                         >
-                            <source src="/sequence/frame_95.jpg" type="image/jpeg" />
+                            <source src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/sequence/frame_95.jpg`} type="image/jpeg" />
                         </video>
                         <div
                             style={{
